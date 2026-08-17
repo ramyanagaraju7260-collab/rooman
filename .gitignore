@@ -1,0 +1,20 @@
+# Python Virtual Environment and Cache
+backend/venv/
+backend/__pycache__/
+backend/temp_uploads/
+backend/resume_screening.db
+backend/.env
+
+# Node Dependencies and Build outputs
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# OS / IDE configurations
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.gemini/
+*.log
